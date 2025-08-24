@@ -1,0 +1,6 @@
+main.tsx:4 
+        
+        
+       GET http://localhost:3001/App.tsx?t=1756057401702 net::ERR_ABORTED 500 (Internal Server Error)
+
+
